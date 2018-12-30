@@ -5,6 +5,12 @@
 * To learn about server-client architecture
 * To practice front-end web development using HTML and CSS
 
+**Content**
+-----------------------------------------------
+[Project structure](https://github.com/Shash0405/Login-server/wiki/Project-Structure) 
+
+[Go language](https://github.com/Shash0405/Login-server/wiki/Go-language) 
+
 ### Team-members
 * Shashwati Shradha
 * Manasi Paste
@@ -19,4 +25,5 @@
 * Create an account
 * Login to the serve
 * See the list of active users
+
 
