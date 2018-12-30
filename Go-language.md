@@ -2,6 +2,7 @@
 
 * [Comparison between Java, C++, Python and Scala](https://github.com/Shash0405/Login-server/wiki/Comparison-between-Java,-C--,-Python-and-Scala)
 * [Syntax](https://github.com/Shash0405/Login-server/wiki/_new)
+* [Parsing]
 * [Type systems](https://github.com/Shash0405/Login-server/wiki/Function-OOP-specialties)
 * [Object-oriented programming](https://github.com/Shash0405/Login-server/wiki/Syntax,-parsing,-binding)
 * [Memory management]
