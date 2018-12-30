@@ -1,16 +1,4 @@
 
-### Structure
-    
-**Modules**. A module is a collection of related Go packages that are versioned together as a single unit. Most often, a single version-control repository corresponds exactly to a single module, but alternatively, a single version-control repository can hold multiple modules. Modules are an experimental opt-in feature in Go 1.11, with the hope of incorporating feedback and finalizing the feature for Go 1.12. 
-
-**Packages**. Go programs are constructed by linking together packages. A package in turn is constructed from one or more source files that together declare constants, types, variables and functions belonging to the package and which are accessible in all files of the same package. Those elements may be exported and used in another package.
-
-**Namespace**. Namespace is handled using third party package. 
-
-Scope operator. Go is scoped using blocks. Blocks are sequence of statements within curly braces. An identifier declared in a block may be re-declared in an inner block. While the identifier of the inner declaration is in scope, it denotes the entity declared by the inner declaration. 
-    
-
-### Memory management
 Typically, a functions parameters and local variables are allocated on the stack. Data that has longer lifespan than the scope it was created in finds place on heap. Data segment where global variables are sorted.
     Go routines have threads on which the memory is managed as follows:
 as threads share same address space, so for each thread, it must have its own stack.
