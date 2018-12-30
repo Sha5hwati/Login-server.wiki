@@ -1,4 +1,3 @@
-# Type Systems
 
 ### Dynamically typed language
 Go Language (GoLang) is Statically typed. This makes sense with Go’s overall goals and aspirations. One of the quotes directly from the GoLang FAQ specifically states, “Go addressed these issues by attempting to combine the ease of programming of an interpreted, dynamically typed language with the efficiency and safety of a statically typed, compiled language.”
