@@ -1,5 +1,3 @@
-# Object-oriented programming in Go Language
-
 While it may seem like GoLang doesn’t have classes, they do actually define objects that can be used to define common code for code reuse of objects that are “the same”. However, they followed Java in the multiple inheritance scheme with interfaces, rather than having classes. This would still make GoLang module based.
 
 ```
