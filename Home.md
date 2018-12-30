@@ -1,5 +1,9 @@
 # Welcome to the Login-server wiki!
 
+### Aim
+* To learn a new programming language - _Go Language_
+* To learn about server-client architecture
+* To practice front-end web development using HTML and CSS
 
 ### Team-members
 * Shashwati Shradha
@@ -8,7 +12,7 @@
 
 ### Language
 * Go 1.11
-* HTML5
+* HTML
 * CSS
 
 ### Features
