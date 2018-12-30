@@ -1,5 +1,4 @@
 # Comparison to C++, Java, Python and Scala
-Compare and contrast Go to C++, Java, Python, and/or Scala
 
 ### Location it is used
 The biggest comparison would have to be Go Language (GoLang), C++, and Python. The heaviest comparisons should be between GoLang and Python. One quick sentence for background, GoLang is a language by Google to solve the frustrations they had with Python (their goal was to combine the performance advantages of C++ with Python), and Google is a good authority on this as early Googlers (Sergey, Larry, Craig, etc.) solidified the decision of “Python where we can, C++ where we must.” [source] Naturally then, Python and GoLang have overlaps in usages.
