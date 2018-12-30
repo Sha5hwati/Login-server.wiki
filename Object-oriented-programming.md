@@ -1,39 +1,5 @@
-# Function/OOP/specialties
+# Object-oriented programming in Go Language
 
-### Functions
-
-GoLang has first class functions, so functions can be assigned to variables and passed in as parameters. As for parameters, it is very C++ like. It is only pass-by-value.
-
-The pass-by-value and looks like this:
-
-```
-func zero(x int) {
-  x = 0
-}
-func main() {
-  x := 5
-  zero(x)
-  fmt.Println(x) // x is still 5
-}
-```
-
-Pass by reference can be faked using pointers, as follows:
-
-```
-func changeValue(p *int) {
-    p = 10
-}
-
-func main() {
-    var x:= 5
-
-    changeValue(&x)
-
-    fmt.Println(x) //x is 10
-}
-```
-
-### OPP
 While it may seem like GoLang doesn’t have classes, they do actually define objects that can be used to define common code for code reuse of objects that are “the same”. However, they followed Java in the multiple inheritance scheme with interfaces, rather than having classes. This would still make GoLang module based.
 
 ```
