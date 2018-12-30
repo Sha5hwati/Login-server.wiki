@@ -5,5 +5,5 @@
 * [Parsing]
 * [Type systems](https://github.com/Shash0405/Login-server/wiki/Function-OOP-specialties)
 * [Object-oriented programming](https://github.com/Shash0405/Login-server/wiki/Syntax,-parsing,-binding)
-* [Memory management]
+* [Memory management](https://github.com/Shash0405/Login-server/wiki/Memory-management)
 * [Goroutines](https://github.com/Shash0405/Login-server/wiki/Goroutines)
