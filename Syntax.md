@@ -1,5 +1,3 @@
-# Sytax
-
 Go Language (GoLang) is imperative. The syntax is as follows:
 
 No semicolon at the end of each line
@@ -89,7 +87,11 @@ func main() {
 
     fmt.Println(x) //x is 10
 }
-``
+```
+
+> Function overloading and overriding
+
+GoLang does not support overloading of methods and operators. It makes method dispatching simpler, which was ultimately GoLang’s decision to have rather than the convenience overloading provides. GoLang does not support function extension or function overwriting. It matches functions with their names only and not parameters.
 
 ### Build-in data types and their ranges
 Some of the build in data types are as follows: 
