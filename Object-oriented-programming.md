@@ -24,10 +24,6 @@ Above are three structs OOP for example. We have a base struct and two other str
 All of the member properties (fields) are public except for mean. The mean field in the Animal struct starts with a lowercase letter. In Go, the case of the first letter for variables, structs, fields, functions, etc. determine the access specification. Use a capital letter and it’s public, use a lowercase letter and it’s private. An identifier that starts with a capital letter is exported from the package, and can be accessed by anyone outside the package that declares it.
 If an identifier starts with a lowercase letter, it can only be accessed from within the package.
 
-### Function overloading and overriding
-
-GoLang does not support overloading of methods and operators. It makes method dispatching simpler, which was ultimately GoLang’s decision to have rather than the convenience overloading provides. GoLang does not support function extension or function overwriting. It matches functions with their names only and not parameters.
-
 ### Specialties
 
 One of the main specialties of Go language is it’s goroutines. Goroutines are functions or methods that run concurrently with other functions or methods. Goroutines are extremely cheap when compared to threads.
