@@ -7,9 +7,9 @@
 
 **Content**
 -----------------------------------------------
-[Project structure](https://github.com/Shash0405/Login-server/wiki/Project-Structure) 
+[Project structure](https://github.com/Sha5hwati/Login-server/wiki/Project-Structure) 
 
-[Go language](https://github.com/Shash0405/Login-server/wiki/Go-language) 
+[Go language](https://github.com/Sha5hwati/Login-server/wiki/Go-language) 
 
 ### Team-members
 * Shashwati Shradha
