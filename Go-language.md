@@ -23,10 +23,10 @@ Go (often referred to as Golang) is a programming language designed by Google. G
 
 ***
 ### More about the language
-* [Comparison between Java, C++, Python and Scala](https://github.com/Shash0405/Login-server/wiki/Comparison-between-Java,-C--,-Python-and-Scala)
-* [Syntax](https://github.com/Shash0405/Login-server/wiki/Syntax)
-* [Parsing](https://github.com/Shash0405/Login-server/wiki/Parsing)
-* [Type systems](https://github.com/Shash0405/Login-server/wiki/Type-systems)
-* [Object-oriented programming](https://github.com/Shash0405/Login-server/wiki/Object-oriented-programming)
-* [Memory management](https://github.com/Shash0405/Login-server/wiki/Memory-management)
-* [Goroutines](https://github.com/Shash0405/Login-server/wiki/Goroutines)
+* [Comparison between Java, C++, Python and Scala](https://github.com/Sha5hwati/Login-server/wiki/Comparison-between-Java,-C--,-Python-and-Scala)
+* [Syntax](https://github.com/Sha5hwati/Login-server/wiki/Syntax)
+* [Parsing](https://github.com/Sha5hwati/Login-server/wiki/Parsing)
+* [Type systems](https://github.com/Sha5hwati/Login-server/wiki/Type-systems)
+* [Object-oriented programming](https://github.com/Sha5hwati/Login-server/wiki/Object-oriented-programming)
+* [Memory management](https://github.com/Sha5hwati/Login-server/wiki/Memory-management)
+* [Goroutines](https://github.com/Sha5hwati/Login-server/wiki/Goroutines)
