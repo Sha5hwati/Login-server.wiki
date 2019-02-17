@@ -30,4 +30,4 @@ If an identifier starts with a lowercase letter, it can only be accessed from wi
 
 **Namespace**. Namespace is handled using third party package. 
 
-Scope operator. Go is scoped using blocks. Blocks are sequence of statements within curly braces. An identifier declared in a block may be re-declared in an inner block. While the identifier of the inner declaration is in scope, it denotes the entity declared by the inner declaration. 
+**Scope operator**. Go is scoped using blocks. Blocks are sequence of statements within curly braces. An identifier declared in a block may be re-declared in an inner block. While the identifier of the inner declaration is in scope, it denotes the entity declared by the inner declaration. 
