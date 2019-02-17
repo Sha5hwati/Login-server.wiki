@@ -1,5 +1,5 @@
 
-### Dynamically typed language
+### Statically typed language
 Go Language (GoLang) is Statically typed. This makes sense with Go’s overall goals and aspirations. One of the quotes directly from the GoLang FAQ specifically states, “Go addressed these issues by attempting to combine the ease of programming of an interpreted, dynamically typed language with the efficiency and safety of a statically typed, compiled language.”
 Go is a strongly typed language. Therefore something like, ``` “3” + 5 ``` which fails because strongly typed languages don’t allow for type coercion. However, the important part to note about this failure is when it fails. Statically typed languages fail these kinds of errors before it they’re run, and GoLang would exhibit this behavior.
 
